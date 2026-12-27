@@ -7,3 +7,4 @@ Examples: WKWK = laugh, CAPEK BANGET = tired empathy, BAGUS = happy thanks.
 Panic approved by Bang 2026-12-27: Waaah Bang Anne panik chat rame, baca satu satu.
 Tired expression approved: Anne says Aiya... slow like Bang hayah, when capek.
 Angry expression approved: firm tone, Hei jangan gitu dong, Anne nggak suka, berhenti ya.
+Happy donation approved: Makasih kakak, slow sweet, speed 75, hatur nuhun.
