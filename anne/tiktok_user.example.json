@@ -1,0 +1,8 @@
+{
+  "tiktok_username": "@your_username",
+  "region": "Bogor, Jawa Barat, Indonesia",
+  "language": ["id", "su", "nl"],
+  "ai_label": true,
+  "stream_key_env": "TIKTOK_STREAM_KEY",
+  "note": "Stream key held by account owner in local .env, never commit to repo. Anne face and voice locked, outfit free."
+}
