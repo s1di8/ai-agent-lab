@@ -1,0 +1,11 @@
+{
+  "platforms": {
+    "tiktok": {"username": "@your_username", "stream_key_env": "TIKTOK_STREAM_KEY"},
+    "youtube": {"channel": "@your_channel", "stream_key_env": "YOUTUBE_STREAM_KEY"},
+    "facebook": {"page": "your_page", "stream_key_env": "FACEBOOK_STREAM_KEY"},
+    "instagram": {"username": "@your_username", "stream_key_env": "INSTAGRAM_STREAM_KEY"}
+  },
+  "region": "Bogor, Jawa Barat, Indonesia",
+  "language": ["id", "su", "nl"],
+  "ai_label": true
+}
